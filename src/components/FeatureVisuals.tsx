@@ -387,7 +387,7 @@ export function WorkshopFinderPreview() {
         </div>
 
         <div
-          className={`relative h-[145px] md:h-[249px] w-full flex-1 rounded-[14px] bg-[#e4eddf] overflow-hidden transition-shadow duration-500 ${
+          className={`relative h-[204px] md:h-[249px] w-full md:flex-1 rounded-[14px] bg-[#e4eddf] overflow-hidden transition-shadow duration-500 ${
             walkthroughPlaying && walkthroughStep === 3
               ? 'ring-2 ring-[#b5fe81] ring-offset-2'
               : ''
